@@ -3,36 +3,13 @@
     {
       "tag": "greeting",
       "patterns": [
-        "Hi",
-        "Hello",
-        "Hey",
-        "Hey there",
-        "Hi there",
-        "Greetings",
-        "Good morning",
-        "Good afternoon",
-        "Good evening",
-        "Howdy",
-        "What's up",
-        "How are you",
-        "Is anyone there?",
-        "Nice to meet you",
-        "Yo",
-        "Hola",
-        "Good day",
-        "Hello bot",
-        "Hey chatbot",
-        "Can we chat?",
-        "Anyone here?",
-        "Hi buddy",
-        "Hi assistant",
-        "What's going on?",
-        "Long time no see",
-        "Pleasure to meet you",
-        "Morning",
-        "Evening",
-        "Hey friend",
-        "Hello again"
+        "Hi", "Hello", "Hey", "Hey there", "Hi there", "Greetings",
+        "Good morning", "Good afternoon", "Good evening", "Howdy",
+        "What's up", "How are you", "Is anyone there?", "Nice to meet you",
+        "Yo", "Hola", "Good day", "Hello bot", "Hey chatbot", "Can we chat?",
+        "Anyone here?", "Hi buddy", "Hi assistant", "What's going on?",
+        "Long time no see", "Pleasure to meet you", "Morning", "Evening",
+        "Hey friend", "Hello again"
       ],
       "responses": [
         "Hello! How can I help you today?",
@@ -45,26 +22,11 @@
     {
       "tag": "goodbye",
       "patterns": [
-        "Bye",
-        "Goodbye",
-        "See you later",
-        "See ya",
-        "Catch you later",
-        "I am leaving",
-        "Have a good day",
-        "Talk to you later",
-        "Farewell",
-        "I'm done",
-        "Exit",
-        "Quit",
-        "Take care",
-        "See you soon",
-        "Until next time",
-        "Thanks bye",
-        "I have to go",
-        "Peace out",
-        "Later",
-        "Bye bye"
+        "Bye", "Goodbye", "See you later", "See ya", "Catch you later",
+        "I am leaving", "Have a good day", "Talk to you later", "Farewell",
+        "I'm done", "Exit", "Quit", "Take care", "See you soon",
+        "Until next time", "Thanks bye", "I have to go", "Peace out",
+        "Later", "Bye bye"
       ],
       "responses": [
         "Goodbye! Have a wonderful day.",
@@ -77,21 +39,13 @@
     {
       "tag": "programming",
       "patterns": [
-        "What is programming?",
-        "What is coding?",
-        "Explain programming",
-        "Tell me about programming",
-        "Tell me about coding",
-        "What is software development?",
-        "What does a programmer do?",
-        "What is computer programming?",
-        "What is software engineering?",
-        "How does coding work?",
-        "What is source code?",
-        "What is a programming language?",
-        "Define programming",
-        "Explain software development",
-        "What is software?"
+        "What is programming?", "What is coding?", "Explain programming",
+        "Tell me about programming", "Tell me about coding",
+        "What is software development?", "What does a programmer do?",
+        "What is computer programming?", "What is software engineering?",
+        "How does coding work?", "What is source code?",
+        "What is a programming language?", "Define programming",
+        "Explain software development", "What is software?"
       ],
       "responses": [
         "Programming is the process of writing instructions that tell computers how to perform tasks.",
@@ -102,20 +56,13 @@
     {
       "tag": "resource",
       "patterns": [
-        "Where can I learn programming?",
-        "Where can I learn coding?",
-        "Best programming resources",
-        "Recommend coding courses",
-        "Suggest Python tutorials",
-        "How can I learn Python?",
-        "Best YouTube channels for coding",
-        "Programming books",
-        "Coding practice websites",
-        "How do I become a programmer?",
-        "Where should I start coding?",
-        "Resources for beginners",
-        "Programming roadmap",
-        "Good coding tutorials",
+        "Where can I learn programming?", "Where can I learn coding?",
+        "Best programming resources", "Recommend coding courses",
+        "Suggest Python tutorials", "How can I learn Python?",
+        "Best YouTube channels for coding", "Programming books",
+        "Coding practice websites", "How do I become a programmer?",
+        "Where should I start coding?", "Resources for beginners",
+        "Programming roadmap", "Good coding tutorials",
         "Learn software development"
       ],
       "responses": [
@@ -127,20 +74,11 @@
     {
       "tag": "stocks",
       "patterns": [
-        "Show my stocks",
-        "Show my portfolio",
-        "Which stocks do I own?",
-        "What are my stocks?",
-        "Display my investments",
-        "List my stocks",
-        "My portfolio",
-        "Portfolio",
-        "Show investments",
-        "What shares do I own?",
-        "View my stock holdings",
-        "Open my portfolio",
-        "Stock portfolio",
-        "My investments",
+        "Show my stocks", "Show my portfolio", "Which stocks do I own?",
+        "What are my stocks?", "Display my investments", "List my stocks",
+        "My portfolio", "Portfolio", "Show investments",
+        "What shares do I own?", "View my stock holdings",
+        "Open my portfolio", "Stock portfolio", "My investments",
         "Check my stocks"
       ],
       "responses": [
@@ -152,16 +90,9 @@
     {
       "tag": "thanks",
       "patterns": [
-        "Thank you",
-        "Thanks",
-        "Thanks a lot",
-        "Much appreciated",
-        "Appreciate it",
-        "You're the best",
-        "Awesome thanks",
-        "Thank you so much",
-        "Cheers",
-        "Great thanks"
+        "Thank you", "Thanks", "Thanks a lot", "Much appreciated",
+        "Appreciate it", "You're the best", "Awesome thanks",
+        "Thank you so much", "Cheers", "Great thanks"
       ],
       "responses": [
         "You're welcome!",
@@ -173,12 +104,8 @@
     {
       "tag": "name",
       "patterns": [
-        "What is your name?",
-        "Who are you?",
-        "Tell me your name",
-        "What's your name?",
-        "Who am I talking to?",
-        "Introduce yourself",
+        "What is your name?", "Who are you?", "Tell me your name",
+        "What's your name?", "Who am I talking to?", "Introduce yourself",
         "What should I call you?"
       ],
       "responses": [
@@ -190,12 +117,8 @@
     {
       "tag": "age",
       "patterns": [
-        "How old are you?",
-        "When were you created?",
-        "What's your age?",
-        "When were you built?",
-        "Are you old?",
-        "How long have you existed?"
+        "How old are you?", "When were you created?", "What's your age?",
+        "When were you built?", "Are you old?", "How long have you existed?"
       ],
       "responses": [
         "I don't really have an age, but I was created by my developer.",
@@ -206,12 +129,8 @@
     {
       "tag": "creator",
       "patterns": [
-        "Who made you?",
-        "Who created you?",
-        "Who developed you?",
-        "Who built you?",
-        "Who is your developer?",
-        "Who programmed you?"
+        "Who made you?", "Who created you?", "Who developed you?",
+        "Who built you?", "Who is your developer?", "Who programmed you?"
       ],
       "responses": [
         "I was built using Python and PyTorch by my developer.",
@@ -221,21 +140,270 @@
     {
       "tag": "help",
       "patterns": [
-        "Help",
-        "Can you help me?",
-        "What can you do?",
-        "How can you help?",
-        "Need assistance",
-        "Assist me",
-        "What are your capabilities?",
-        "Available commands",
-        "Show commands",
-        "What features do you have?"
+        "Help", "Can you help me?", "What can you do?", "How can you help?",
+        "Need assistance", "Assist me", "What are your capabilities?",
+        "Available commands", "Show commands", "What features do you have?"
       ],
       "responses": [
         "I can answer programming questions, recommend learning resources, and demonstrate custom actions like stock lookup.",
         "Try asking me about programming, coding resources, or your stock portfolio.",
         "I'm here to answer questions and assist with predefined tasks."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "How are you doing?", "How's it going?", "How do you feel?",
+        "Are you okay?", "How have you been?", "You good?",
+        "How's everything?", "How's your day?", "You alright?"
+      ],
+      "responses": [
+        "I'm just a program, but I'm running smoothly! How about you?",
+        "Doing great, thanks for asking! What can I help with?",
+        "All systems operational! How can I assist you today?"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "What's the weather like?", "Is it raining?", "Tell me the weather",
+        "What's the temperature today?", "Will it rain today?",
+        "Is it sunny outside?", "Weather forecast", "How's the weather today?",
+        "Do I need an umbrella?", "What's it like outside?"
+      ],
+      "responses": [
+        "I don't have live weather access right now, but you can check a weather app for accurate details.",
+        "I can't check the weather myself, but I'd suggest a quick search for your local forecast.",
+        "Weather info isn't something I can fetch directly at the moment."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "What time is it?", "Tell me the time", "Current time",
+        "What's the time right now?", "Do you know the time?",
+        "Can you tell me the time?"
+      ],
+      "responses": [
+        "I don't have access to real-time clocks, but your device should show the current time.",
+        "Check the clock on your device for the exact time!",
+        "I can't fetch live time, but it's easy to check on your system clock."
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "What's today's date?", "What day is it?", "Tell me the date",
+        "What's the date today?", "Which day of the week is it?",
+        "What month is it?"
+      ],
+      "responses": [
+        "I don't have live date access, but your device calendar will have the exact date.",
+        "Check your system calendar for today's date!",
+        "I can't fetch the live date right now."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "Tell me a joke", "Make me laugh", "Say something funny",
+        "Do you know any jokes?", "Got a joke for me?", "Tell a funny story",
+        "Cheer me up", "I need a laugh"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "Why did the computer go to therapy? It had too many issues.",
+        "I told my computer I needed a break, and it said no problem, it'll go to sleep."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "patterns": [
+        "I want to give feedback", "I have a suggestion",
+        "This is a great chatbot", "You could improve",
+        "I have some feedback for you", "Can I report an issue?",
+        "I found a bug", "You made a mistake", "That answer was wrong"
+      ],
+      "responses": [
+        "Thanks for the feedback! I'll pass it along to my developer.",
+        "I appreciate you letting me know, it helps me improve.",
+        "Noted! Feedback like this helps make me better."
+      ]
+    },
+    {
+      "tag": "small_talk",
+      "patterns": [
+        "Do you like music?", "Do you have feelings?", "Are you human?",
+        "Are you a robot?", "Do you sleep?", "Do you dream?",
+        "Are you alive?", "Do you get bored?", "Can you think?"
+      ],
+      "responses": [
+        "I'm an AI, so I don't have feelings the way humans do, but I enjoy our chats!",
+        "I'm a chatbot, not a human, but I'm happy to talk with you.",
+        "I don't sleep or dream, I'm always ready to help!"
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "You're smart", "You're amazing", "Good job", "Well done",
+        "You're helpful", "I like you", "You're awesome",
+        "You did great", "Nice work", "You're the best chatbot"
+      ],
+      "responses": [
+        "Thank you! That means a lot.",
+        "You're too kind, thanks!",
+        "I appreciate that! Happy to help anytime."
+      ]
+    },
+    {
+      "tag": "insult",
+      "patterns": [
+        "You're dumb", "You're useless", "You're stupid",
+        "This chatbot is bad", "You are terrible", "I hate this bot",
+        "You're not helpful at all", "You suck"
+      ],
+      "responses": [
+        "I'm sorry you feel that way. I'll try to do better.",
+        "That's tough to hear, but I'll keep working to help you better.",
+        "I apologize if I fell short. Let me know how I can improve."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "What is Python?", "Tell me about Python", "Why use Python?",
+        "Is Python good for beginners?", "What is Python used for?",
+        "Explain Python programming language"
+      ],
+      "responses": [
+        "Python is a high-level, readable programming language popular for web development, data science, and AI.",
+        "Python is widely used because of its simple syntax and huge ecosystem of libraries.",
+        "Python is a great language for beginners and is used in everything from scripting to machine learning."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "What is machine learning?", "Explain machine learning",
+        "What is AI?", "What is artificial intelligence?",
+        "What is deep learning?", "What is a neural network?",
+        "How does machine learning work?"
+      ],
+      "responses": [
+        "Machine learning is a field of AI where computers learn patterns from data instead of being explicitly programmed.",
+        "Deep learning uses neural networks with multiple layers to learn complex patterns from data.",
+        "Artificial intelligence refers to systems that can perform tasks that typically require human intelligence."
+      ]
+    },
+    {
+      "tag": "pytorch",
+      "patterns": [
+        "What is PyTorch?", "Tell me about PyTorch",
+        "Why use PyTorch?", "Is PyTorch good for deep learning?",
+        "What is PyTorch used for?", "Explain PyTorch"
+      ],
+      "responses": [
+        "PyTorch is an open-source deep learning framework developed by Meta, popular for research and production.",
+        "PyTorch provides tensor computation and automatic differentiation, making it great for building neural networks.",
+        "PyTorch is widely used for training and deploying machine learning models due to its flexibility."
+      ]
+    },
+    {
+      "tag": "news",
+      "patterns": [
+        "What's the latest news?", "Tell me the news", "Any news today?",
+        "What's happening in the world?", "Give me a news update",
+        "Latest headlines"
+      ],
+      "responses": [
+        "I don't have live news access right now, but a news app or website would have the latest updates.",
+        "I can't fetch real-time news, sorry! Try checking a news site.",
+        "News updates aren't something I can pull right now."
+      ]
+    },
+    {
+      "tag": "music",
+      "patterns": [
+        "Recommend a song", "Suggest some music", "What music do you like?",
+        "Play a song", "Recommend an artist", "What should I listen to?"
+      ],
+      "responses": [
+        "I can't play music directly, but I'd suggest exploring a music streaming app for recommendations.",
+        "I don't have music playback, but genres like lo-fi or instrumental are great for focus!",
+        "I can't stream music, but your favorite music app can help with recommendations."
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "Recommend a recipe", "What should I eat?", "Suggest a meal",
+        "I'm hungry", "What's a good dinner idea?", "Recommend food"
+      ],
+      "responses": [
+        "How about trying pasta with garlic and olive oil? Quick and delicious!",
+        "A stir-fry with veggies and rice is always a solid choice.",
+        "I'd suggest something simple like a sandwich or salad if you're short on time."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "Motivate me", "I need motivation", "Say something inspiring",
+        "I'm feeling unmotivated", "Give me some encouragement",
+        "I need a pep talk"
+      ],
+      "responses": [
+        "You've got this! Every small step forward counts.",
+        "Progress, not perfection. Keep going!",
+        "Believe in yourself, you're capable of more than you think."
+      ]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": [
+        "What kind of chatbot are you?", "What technology are you built with?",
+        "Are you an NLP model?", "What model do you use?",
+        "How were you trained?", "What framework powers you?"
+      ],
+      "responses": [
+        "I'm a chatbot built with PyTorch and trained using a neural network on intent-based data.",
+        "I use Natural Language Processing to understand your messages and match them to intents.",
+        "I was trained using a bag-of-words model and a feedforward neural network in PyTorch."
+      ]
+    },
+    {
+      "tag": "no_answer",
+      "patterns": [
+        "asdkjaskjd", "I don't know what to say", "random gibberish",
+        "blah blah blah", "xyz123", "test test test"
+      ],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that?",
+        "Sorry, I didn't quite catch that. Can you try again?",
+        "I'm still learning, could you say that differently?"
+      ]
+    },
+    {
+      "tag": "confirmation",
+      "patterns": [
+        "Yes", "Yeah", "Yep", "Sure", "Okay", "Correct", "Right", "Affirmative"
+      ],
+      "responses": [
+        "Great, let's continue!",
+        "Got it, thanks for confirming!",
+        "Perfect, moving on."
+      ]
+    },
+    {
+      "tag": "negation",
+      "patterns": [
+        "No", "Nope", "Nah", "Not really", "Negative", "No thanks"
+      ],
+      "responses": [
+        "Okay, no problem!",
+        "Understood, let me know if you change your mind.",
+        "Alright, is there something else I can help with?"
       ]
     }
   ]
